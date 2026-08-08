@@ -1,0 +1,224 @@
+/* GRID MODERNO */
+main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-areas:
+        "sub1 sub1"
+        "section1 section1"
+        "map aside"
+        "sub2 aside"
+        "section2 aside";
+    gap: 20px;
+    padding: 20px;
+}
+
+/* TITULOS */
+#sub1, #sub2 {
+    grid-column: span 2;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* SECTION 1 */
+#section1 {
+    grid-area: section1;
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* viewport mantiene carrusel */
+.viewport {
+    overflow: hidden;
+    width: 100%;
+}
+
+.track {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s ease;
+}
+
+.track > div {
+    flex: 0 0 calc((100% - 40px)/3);
+    text-align: center;
+}
+
+.news {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+}
+
+/* MAPA */
+article {
+    grid-area: map;
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+#map {
+    width: 100%;
+    height: 450px;
+    border-radius: 10px;
+}
+
+/* SECTION 2 */
+#section2 {
+    grid-area: section2;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#section2 > div {
+    display: flex;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.locals {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+}
+
+#section2 .text {
+    padding: 10px;
+    font-size: 13px;
+}
+
+/* ASIDE */
+aside {
+    grid-area: aside;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+aside img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* BOTONES */
+.prev, .next {
+    background: #2c3e50;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+    header {
+        grid-area: header;
+        border-bottom: solid 2px black;
+    }
+    header nav {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        padding-left: 10px;
+        font-size: 16px;
+    }
+
+    nav img:nth-child(1) {
+        width: 70px;
+        height: 70px;
+        padding-top: 25px;
+    }
+
+    nav img:nth-child(2) {
+        width: 120px;
+        height: 100px;
+        padding-top: 10px;
+    }
+
+    nav button {
+        cursor: pointer;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    #locationButton {
+        color:lightseagreen;
+        background-color: white;
+        border: none;
+        font-family: 'Times New Roman', Times, serif;
+        width: auto;
+        height: 20px;
+        margin-top: 50px;
+    }
+
+    #searchButton {
+        display: flex;
+        color:steelblue;
+        background-color: bisque;
+        border-radius: 8px;
+        width: 550px;
+        height: 36px;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: left;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 42px;
+        margin-left: 25px;
+    }
+
+    #loop {
+        background-color:aliceblue;
+        border-radius: 18px;
+        border: solid black 1px;
+        padding: 4px;
+    }
+
+    #uploadButton {
+        color:lightseagreen;
+        background-color: white;
+        border: none;
+        font-family: 'Times New Roman', Times, serif;
+        width: auto;
+        height: 20px;
+        margin-top: 47px;
+        margin-left: 20px;
+    }
+
+    #accountButton {
+        color: black;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        text-decoration: none;
+        cursor: pointer;
+        width: auto;
+        height: 20px;
+        margin-top: 49px;
+        margin-left: 25px;
+    }
+
+    footer {
+        grid-area: footer;
+        color: black;
+        font-weight:bold;
+        background-color:thistle;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 14px;
+        text-align: center;
+        padding: 5px 0px;
+    }
+
+body {
+    background: linear-gradient(
+        to bottom,
+        #ffffff 0px,
+        #ffffff 180px,
+        #e8f5e9 300px,
+        #81c784 600px,
+        #2e8b57 1000px,
+        #1b5e20 100%
+    );
+}
